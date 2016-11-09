@@ -1,0 +1,1 @@
+Bonjour, le wiki est en cour de rédaction.
